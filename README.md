@@ -1,10 +1,10 @@
-<!-- atualizado: 22/12/2026 - 14:29:59 -->
+<!-- atualizado: 23/12/2026 - 14:07:00 -->
 
 <h1 align="center">📊 DATASUS - SIASUS</h1>
 
 <p align="center">
   <a href="https://github.com/MiguelReisB/SIASUS-DATASUS/actions/workflows/sync-datasus.yml"><img alt="GitHub Actions" src="https://img.shields.io/github/actions/workflow/status/MiguelReisB/SIASUS-DATASUS/sync-datasus.yml?label=GitHub%20Actions&amp;logo=githubactions&amp;style=for-the-badge&amp;logoColor=white"></a>
-  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=22%2F12%2F2026%20-%2014%3A29%3A59&amp;style=for-the-badge&amp;color=blue">
+  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=23%2F12%2F2026%20-%2014%3A07%3A00&amp;style=for-the-badge&amp;color=blue">
 </p>
 
 Espelho **não oficial** dos arquivos do **Sistema de Informações Ambulatoriais do SUS (SIA)**, atualizado automaticamente todos os dias.
@@ -52,7 +52,6 @@ Primeira instalação: rode o `INSTSIA` e depois o `SIA` mais recente.
 | Arquivo | Tamanho | Data no DATASUS |
 |---|---|---|
 | [SIA0612.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/SIA0612.exe) | 7.2 MB | 22/12/2026 |
-| [SIA0611.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/SIA0611.exe) | 7.2 MB |  |
 | [INSTSIA0200.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/INSTSIA0200.exe) | 2.0 MB | 12/12/2019 |
 | [versaominima.txt](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/versaominima.txt) | 2 KB | 31/03/2023 |
 | [procedimentosAjustesHabilitacoes160126.xls](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/procedimentosAjustesHabilitacoes160126.xls) | 84 KB | 20/01/2026 |
@@ -124,4 +123,4 @@ Os arquivos são públicos e mantidos pelo Ministério da Saúde. Este repositó
 
 ---
 
-Última atualização dos arquivos: **22/12/2026 - 14:29:59** (Brasília)
+Última atualização dos arquivos: **23/12/2026 - 14:07:00** (Brasília)
