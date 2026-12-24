@@ -1,10 +1,10 @@
-<!-- atualizado: 23/12/2026 - 14:07:00 -->
+<!-- atualizado: 24/12/2026 - 14:07:27 -->
 
 <h1 align="center">📊 DATASUS - SIASUS</h1>
 
 <p align="center">
   <a href="https://github.com/MiguelReisB/SIASUS-DATASUS/actions/workflows/sync-datasus.yml"><img alt="GitHub Actions" src="https://img.shields.io/github/actions/workflow/status/MiguelReisB/SIASUS-DATASUS/sync-datasus.yml?label=GitHub%20Actions&amp;logo=githubactions&amp;style=for-the-badge&amp;logoColor=white"></a>
-  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=23%2F12%2F2026%20-%2014%3A07%3A00&amp;style=for-the-badge&amp;color=blue">
+  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=24%2F12%2F2026%20-%2014%3A07%3A27&amp;style=for-the-badge&amp;color=blue">
 </p>
 
 Espelho **não oficial** dos arquivos do **Sistema de Informações Ambulatoriais do SUS (SIA)**, atualizado automaticamente todos os dias.
@@ -70,7 +70,7 @@ Nome do arquivo: `BDSIA` + AAAAMM + revisão (a, b, c...).
 
 | Arquivo | Tamanho | Data no DATASUS |
 |---|---|---|
-| [BDSIA202611b.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202611b.exe) | 10.0 MB | 21/12/2026 |
+| [BDSIA202611c.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202611c.exe) | 9.8 MB | 23/12/2026 |
 | [BDSIA202610b.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202610b.exe) | 9.9 MB | 12/11/2026 |
 | [BDSIA202609c.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202609c.exe) | 9.7 MB | 06/11/2026 |
 | [BDSIA202608c.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202608c.exe) | 9.3 MB | 06/11/2026 |
@@ -123,4 +123,4 @@ Os arquivos são públicos e mantidos pelo Ministério da Saúde. Este repositó
 
 ---
 
-Última atualização dos arquivos: **23/12/2026 - 14:07:00** (Brasília)
+Última atualização dos arquivos: **24/12/2026 - 14:07:27** (Brasília)
