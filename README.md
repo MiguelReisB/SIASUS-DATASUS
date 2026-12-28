@@ -1,10 +1,10 @@
-<!-- atualizado: 24/12/2026 - 14:07:27 -->
+<!-- atualizado: 28/12/2026 - 17:41:41 -->
 
 <h1 align="center">📊 DATASUS - SIASUS</h1>
 
 <p align="center">
   <a href="https://github.com/MiguelReisB/SIASUS-DATASUS/actions/workflows/sync-datasus.yml"><img alt="GitHub Actions" src="https://img.shields.io/github/actions/workflow/status/MiguelReisB/SIASUS-DATASUS/sync-datasus.yml?label=GitHub%20Actions&amp;logo=githubactions&amp;style=for-the-badge&amp;logoColor=white"></a>
-  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=24%2F12%2F2026%20-%2014%3A07%3A27&amp;style=for-the-badge&amp;color=blue">
+  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=28%2F12%2F2026%20-%2017%3A41%3A41&amp;style=for-the-badge&amp;color=blue">
 </p>
 
 Espelho **não oficial** dos arquivos do **Sistema de Informações Ambulatoriais do SUS (SIA)**, atualizado automaticamente todos os dias.
@@ -104,9 +104,9 @@ Primeira instalação: rode o `SETUP` e depois o `ATUALIZA` mais recente.
 | Arquivo | Tamanho | Data no DATASUS |
 |---|---|---|
 | [RAAS3_SETUP_0300.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/RAAS3_SETUP_0300.exe) | 31.5 MB | 05/11/2026 |
-| [RAAS3_ATUALIZA_0304.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/RAAS3_ATUALIZA_0304.exe) | 4.4 MB | 21/12/2026 |
+| [RAAS3_ATUALIZA_0305.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/RAAS3_ATUALIZA_0305.exe) | 4.4 MB | 28/12/2026 |
 | [raas_lerNotas.txt](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/raas_lerNotas.txt) | 21 KB | 08/05/2026 |
-| [raas_leiame.txt](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/raas_leiame.txt) | 7 KB | 21/12/2026 |
+| [raas_leiame.txt](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/raas_leiame.txt) | 7 KB | 28/12/2026 |
 | [Layout_Exportacao_RAAS.pdf](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/Layout_Exportacao_RAAS.pdf) | 67 KB | 05/11/2026 |
 
 > Arquivos com o nome do sistema na frente (ex.: `APAC_LERNOTAS.TXT`) foram renomeados porque o DATASUS usa o mesmo nome em mais de um sistema.
@@ -123,4 +123,4 @@ Os arquivos são públicos e mantidos pelo Ministério da Saúde. Este repositó
 
 ---
 
-Última atualização dos arquivos: **24/12/2026 - 14:07:27** (Brasília)
+Última atualização dos arquivos: **28/12/2026 - 17:41:41** (Brasília)
