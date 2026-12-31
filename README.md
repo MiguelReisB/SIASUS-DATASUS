@@ -1,10 +1,10 @@
-<!-- atualizado: 30/12/2026 - 17:15:56 -->
+<!-- atualizado: 31/12/2026 - 14:46:55 -->
 
 <h1 align="center">📊 DATASUS - SIASUS</h1>
 
 <p align="center">
   <a href="https://github.com/MiguelReisB/SIASUS-DATASUS/actions/workflows/sync-datasus.yml"><img alt="GitHub Actions" src="https://img.shields.io/github/actions/workflow/status/MiguelReisB/SIASUS-DATASUS/sync-datasus.yml?label=GitHub%20Actions&amp;logo=githubactions&amp;style=for-the-badge&amp;logoColor=white"></a>
-  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=30%2F12%2F2026%20-%2017%3A15%3A56&amp;style=for-the-badge&amp;color=blue">
+  <img alt="Última atualização" src="https://img.shields.io/static/v1?label=%C3%9Altima%20atualiza%C3%A7%C3%A3o&amp;message=31%2F12%2F2026%20-%2014%3A46%3A55&amp;style=for-the-badge&amp;color=blue">
 </p>
 
 Espelho **não oficial** dos arquivos do **Sistema de Informações Ambulatoriais do SUS (SIA)**, atualizado automaticamente todos os dias.
@@ -51,6 +51,7 @@ Primeira instalação: rode o `INSTSIA` e depois o `SIA` mais recente.
 
 | Arquivo | Tamanho | Data no DATASUS |
 |---|---|---|
+| [SIA0614.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/SIA0614.exe) | 7.2 MB | 30/12/2026 |
 | [SIA0613.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/SIA0613.exe) | 7.2 MB | 29/12/2026 |
 | [INSTSIA0200.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/INSTSIA0200.exe) | 2.0 MB | 12/12/2019 |
 | [versaominima.txt](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/versaominima.txt) | 2 KB | 31/03/2023 |
@@ -77,7 +78,7 @@ Nome do arquivo: `BDSIA` + AAAAMM + revisão (a, b, c...).
 | [BDSIA202609c.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202609c.exe) | 9.7 MB | 06/11/2026 |
 | [BDSIA202608c.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202608c.exe) | 9.3 MB | 06/11/2026 |
 | [BDSIA202607c.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDSIA202607c.exe) | 9.4 MB | 06/11/2026 |
-| [bdsia_LERNOTAS.TXT](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/bdsia_LERNOTAS.TXT) | 180 KB | 29/12/2026 |
+| [bdsia_LERNOTAS.TXT](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/bdsia_LERNOTAS.TXT) | 180 KB | 30/12/2026 |
 | [BDNOTAS.TXT](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/BDNOTAS.TXT) | 61 KB | 30/12/2026 |
 
 ## 💰 FPO - Programação Físico-Orçamentária
@@ -87,8 +88,9 @@ Primeira instalação: rode o `Instalador` e depois o `Atualiza` mais recente.
 | Arquivo | Tamanho | Data no DATASUS |
 |---|---|---|
 | [FPOMAG_Instalador_0100.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/FPOMAG_Instalador_0100.exe) | 6.1 MB | 10/06/2008 |
+| [FPOMAG_Atualiza_0310.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/FPOMAG_Atualiza_0310.exe) | 3.5 MB | 30/12/2026 |
 | [FPOMAG_Atualiza_0309.exe](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/FPOMAG_Atualiza_0309.exe) | 3.5 MB | 29/12/2026 |
-| [FPO_Leiame.txt](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/FPO_Leiame.txt) | 73 KB | 29/12/2026 |
+| [FPO_Leiame.txt](https://github.com/MiguelReisB/SIASUS-DATASUS/releases/download/arquivos/FPO_Leiame.txt) | 73 KB | 30/12/2026 |
 
 ## 📋 APAC - Autorização de Procedimentos de Alta Complexidade
 
@@ -124,4 +126,4 @@ Os arquivos são públicos e mantidos pelo Ministério da Saúde. Este repositó
 
 ---
 
-Última atualização dos arquivos: **30/12/2026 - 17:15:56** (Brasília)
+Última atualização dos arquivos: **31/12/2026 - 14:46:55** (Brasília)
